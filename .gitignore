@@ -1,0 +1,29 @@
+# Build & distribution outputs
+/build/
+/out/
+/dist/
+CMakeUserPresets.json
+*.user
+*.suo
+*.sln
+*.vcxproj*
+
+# IDE & OS
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Runtime logs, local models, and user data
+*.log
+/models/
+*.bin
+*.onnx
+
+# Never commit secrets or credentials
+.env
+*.key
+*.pem
+*secrets*.json
+*credentials*.json
